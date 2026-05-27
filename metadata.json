@@ -1,0 +1,6 @@
+{
+  "name": "Panshi Restaurant",
+  "description": "A highly polished, modern, and interactive website portal for the legendary Panshi Restaurant in Sylhet, Bangladesh. Styled in raw, textured, kiln-pressed mud editorial aesthetics, fully responsive across mobile, laptops, MacBooks, and wide PC monitors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
